@@ -38,6 +38,8 @@ void permutation()
 재귀 방식과 반복문 방식이 있음.
 
 ```c++
+int n = 5;
+int k = 3;
 //pick k out of n
 void combie(int pivot, vector<int> selectedIndexes)
 {
