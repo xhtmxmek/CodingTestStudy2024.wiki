@@ -7,6 +7,31 @@
 
 do while과 next_permutation 활용하기  
 
+'''c++
+vector<int> intArray = { 2, 1, 3, 5, 7 };
+int n = 5;
+int k = 3;
+void permutation()
+{
+	sort(intArray.begin(), intArray.end());
+	do
+	{		
+		////if choose two element..
+		//for (int i = 0; i < 2; i++)
+		//{
+		//	cout << intArray[i];
+		//}
+
+		for (int element : intArray)
+		{
+			cout << element << "\n";
+		}
+
+	} while (next_permutation(intArray.begin(), intArray.end()));
+}
+'''
+
+
 ### 조합
 
 조합은 순서 상관없이 몇명을 다양하게 뽑을 때 사용함
