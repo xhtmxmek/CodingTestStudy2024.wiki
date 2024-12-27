@@ -7,9 +7,9 @@
 
 do while과 next_permutation 활용하기  
 
-'''c++
+```c++
 vector<int> intArray = { 2, 1, 3, 5, 7 };
-'''
+```
 
 
 ### 조합
