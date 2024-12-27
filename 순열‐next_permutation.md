@@ -8,6 +8,7 @@
 do while과 next_permutation 활용하기  
 
 '''c++
+
 vector<int> intArray = { 2, 1, 3, 5, 7 };
 int n = 5;
 int k = 3;
@@ -29,6 +30,7 @@ void permutation()
 
 	} while (next_permutation(intArray.begin(), intArray.end()));
 }
+
 '''
 
 
